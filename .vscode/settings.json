@@ -1,0 +1,31 @@
+{
+  // Jekyll static site — no Python venv needed here.
+  // Spell checker
+  "spellright.language": ["en"],
+  "spellright.documentTypes": ["markdown", "latex", "plaintext"],
+
+  // Prettier for JS/CSS/HTML/MD
+  "[javascript]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
+    "editor.formatOnSave": true
+  },
+  "[html]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
+    "editor.formatOnSave": false
+  },
+  "[markdown]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
+    "editor.formatOnSave": false
+  },
+  "[css]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
+    "editor.formatOnSave": true
+  },
+
+  // Exclude build output and vendor from file explorer
+  "files.exclude": {
+    "_site/": true,
+    ".jekyll-cache/": true,
+    "node_modules/": true
+  }
+}
