@@ -11,7 +11,7 @@ document.addEventListener("DOMContentLoaded", function () {
   lx.querySelector("input").addEventListener("input", (e) => {
     let goLink = lx.querySelector("a");
     if (e.target.value.length >= 4) {
-      goLink.href = `https://pond.page.link/${e.target.value}`;
+      goLink.href = `/${encodeURIComponent(e.target.value.trim())}`; // see shortLinks.js
       goLink.classList.add("live");
     } else {
       goLink.classList.remove("live");
